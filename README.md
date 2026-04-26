@@ -40,18 +40,25 @@ Buka terminal dan arahkan direktori ke folder backend (`stego-backend`).
 
 a. Buat dan aktifkan lingkungan virtual (Virtual Environment):
    Untuk Windows:
+   ```bash
        python -m venv venv
        venv\Scripts\activate
-       
+   ```
    Untuk macOS/Linux:
+   ```bash
        python3 -m venv venv
        source venv/bin/activate
+   ```
 
 b. Instal semua dependensi yang dibutuhkan melalui file requirements:
+ ```bash
        python -m pip install -r requirements.txt
+ ```
 
 c. Jalankan server Flask:
+```bash
        python app.py
+```
 
    Server backend akan berjalan di `http://127.0.0.1:5000`. Biarkan terminal ini tetap terbuka.
 
@@ -60,10 +67,14 @@ c. Jalankan server Flask:
 Buka terminal baru dan arahkan direktori ke folder frontend (`stego-frontend`).
 
 a. Instal dependensi Node.js:
+```bash
        npm install
+```
 
 b. Jalankan server pengembangan Vite:
+```bash
        npm run dev
+```
 
 c. Buka aplikasi di peramban (browser) Anda. Vite biasanya akan menjalankan antarmuka web di `http://localhost:5173/`.
 
